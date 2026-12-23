@@ -1,0 +1,1033 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>开心亭亭五夜深爱官方_深夜陪伴茶饮_亭下夜话</title>
+<meta name="description" content="开心亭亭五夜深爱官方品牌站，深夜陪伴茶饮与夜话亭体验，分享夜间暖心饮品、守护夜归人和深夜生活灵感。">
+<meta name="keywords" content="开心亭亭五夜深爱官方,深夜茶饮,夜话亭,夜归人,夜间陪伴">
+<meta name="theme-color" content="#1d4e89">
+<meta property="og:title" content="开心亭亭五夜深爱官方_深夜陪伴茶饮_亭下夜话">
+<meta property="og:description" content="开心亭亭五夜深爱官方，专注深夜段的暖心茶饮与亭下夜话，做夜归人可靠的深夜陪伴。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1d4e89;
+  --brand-2:#2f7fb5;
+  --brand-deep:#12304f;
+  --accent:#e8a33d;
+  --accent-soft:#f6d79b;
+  --ink:#16232e;
+  --ink-2:#455566;
+  --ink-3:#6d7d8c;
+  --line:#dbe3ea;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,48,79,.09);
+  --shadow-lg:0 18px 46px rgba(18,48,79,.16);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.8;
+  font-size:clamp(15px,.55vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.container{width:min(1160px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,247,250,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;padding:.75rem 0}
+.logo{
+  font-size:clamp(1.05rem,1.6vw,1.35rem);font-weight:800;letter-spacing:.02em;
+  color:var(--brand-deep);white-space:nowrap;display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),#f6c96b);
+  box-shadow:0 0 0 4px rgba(232,163,61,.18);
+}
+.nav{margin-left:auto}
+.nav-list{display:flex;gap:.25rem;list-style:none;align-items:center}
+.nav-list a{
+  display:block;padding:.5rem .78rem;border-radius:999px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;transition:background .2s,color .2s;
+}
+.nav-list a:hover{background:#e6eef6;color:var(--brand-deep)}
+.nav-list a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;width:44px;height:44px;border-radius:12px;
+  background:#e6eef6;color:var(--brand-deep);align-items:center;justify-content:center;
+  font-size:1.2rem;flex:0 0 auto;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:currentColor;position:relative}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:currentColor;
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(120deg,#12304f 0%,#1d4e89 55%,#2f7fb5 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(232,163,61,.42),transparent 55%),
+             radial-gradient(circle at 8% 88%,rgba(120,190,235,.28),transparent 50%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;
+  align-items:center;padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;
+  letter-spacing:.12em;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.34rem .86rem;border-radius:999px;color:var(--accent-soft);
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.4vw,3rem);line-height:1.25;margin:1rem 0 .9rem;
+  font-weight:800;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--accent-soft)}
+.hero p{color:rgba(255,255,255,.88);font-size:clamp(.96rem,1.3vw,1.06rem);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.45rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--accent);color:#2a1a02;box-shadow:0 10px 24px rgba(232,163,61,.36)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(232,163,61,.5);color:#2a1a02}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);color:#fff}
+.hero-figure{
+  position:relative;border-radius:24px;overflow:hidden;
+  box-shadow:0 24px 60px rgba(0,0,0,.32);border:1px solid rgba(255,255,255,.22);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.6rem 1.1rem .9rem;
+  font-size:.84rem;color:rgba(255,255,255,.92);
+  background:linear-gradient(transparent,rgba(9,24,38,.86));
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;
+  margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.2);
+}
+.hero-stats b{display:block;font-size:clamp(1.25rem,2.4vw,1.7rem);color:var(--accent-soft);line-height:1.3}
+.hero-stats span{font-size:.82rem;color:rgba(255,255,255,.76)}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.section-head{max-width:46rem;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.18em;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:.55rem;
+}
+h2{font-size:clamp(1.35rem,2.6vw,1.95rem);line-height:1.35;color:var(--brand-deep);font-weight:800}
+h3{font-size:clamp(1.04rem,1.6vw,1.18rem);color:var(--brand-deep);font-weight:750;line-height:1.45}
+.section-head p{color:var(--ink-2);margin-top:.7rem;font-size:.98rem}
+.alt-bg{background:linear-gradient(180deg,#ffffff 0%,#eef3f8 100%)}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.search-wrap{position:relative;flex:1 1 260px;max-width:360px}
+.search-wrap input{
+  width:100%;padding:.7rem 2.6rem .7rem 1rem;border:1.5px solid var(--line);
+  border-radius:999px;background:#fff;color:var(--ink);font-size:.94rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(47,127,181,.14)}
+.search-wrap .s-icon{position:absolute;right:1rem;top:50%;transform:translateY(-50%);color:var(--ink-3);font-size:.9rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  padding:.44rem 1rem;border-radius:999px;border:1.5px solid var(--line);
+  background:#fff;font-size:.86rem;font-weight:600;color:var(--ink-2);
+  transition:all .2s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand-deep)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.86rem;color:var(--ink-3);margin-bottom:1.1rem}
+
+/* product grid */
+.grid-products{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c6d6e5}
+.card-media{position:relative;overflow:hidden;aspect-ratio:16/11;background:#e9eff5}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-badge{
+  position:absolute;top:.8rem;left:.8rem;background:rgba(18,48,79,.86);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.22rem .68rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.card-body p{font-size:.9rem;color:var(--ink-2);line-height:1.75}
+.card-meta{
+  display:flex;align-items:center;gap:.8rem;margin-top:auto;padding-top:.85rem;
+  border-top:1px dashed var(--line);font-size:.84rem;color:var(--ink-3);
+}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.32rem;padding:.34rem .74rem;border-radius:999px;
+  border:1.5px solid var(--line);font-size:.82rem;font-weight:650;color:var(--ink-2);
+  transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand-deep);background:#eff5fa}
+.mini-btn.on{background:#fdecec;border-color:#f2b8b8;color:#c9463f}
+.mini-btn.saved{background:#e8f3ff;border-color:#b9d8f4;color:var(--brand)}
+.card-meta .grow{margin-left:auto}
+.empty-note{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-3);
+  border:1.5px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* story / timeline */
+.timeline{position:relative;display:grid;gap:1.1rem}
+.timeline::before{
+  content:"";position:absolute;left:.62rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(var(--brand-2),rgba(47,127,181,.15));
+}
+.tl-item{position:relative;padding-left:2.1rem}
+.tl-item::before{
+  content:"";position:absolute;left:0;top:.5rem;width:1.28rem;height:1.28rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);box-shadow:0 0 0 4px rgba(47,127,181,.12);
+}
+.tl-item b{display:block;color:var(--brand);font-size:.86rem;letter-spacing:.06em;margin-bottom:.2rem}
+.tl-item p{color:var(--ink-2);font-size:.94rem}
+
+/* two-col feature */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.two-col .media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.two-col .media img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.check-list{list-style:none;display:grid;gap:.75rem;margin-top:1.1rem}
+.check-list li{display:flex;gap:.7rem;font-size:.94rem;color:var(--ink-2)}
+.check-list li::before{
+  content:"✓";flex:0 0 auto;width:1.4rem;height:1.4rem;border-radius:50%;
+  background:rgba(47,127,181,.12);color:var(--brand);font-weight:800;font-size:.8rem;
+  display:flex;align-items:center;justify-content:center;margin-top:.22rem;
+}
+
+/* note list w/ like & save */
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1.2rem}
+.note{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.25rem;
+  display:flex;flex-direction:column;gap:.7rem;transition:box-shadow .22s,transform .22s;
+}
+.note:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.note-top{display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--ink-3)}
+.note-top .avatar{
+  width:2rem;height:2rem;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--brand));
+  color:#fff;display:flex;align-items:center;justify-content:center;font-size:.78rem;font-weight:800;
+}
+.note p{font-size:.93rem;color:var(--ink-2)}
+.note-actions{display:flex;gap:.6rem;margin-top:auto;padding-top:.4rem}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:52rem}
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:1rem 1.15rem;text-align:left;font-weight:700;color:var(--brand-deep);font-size:.97rem;
+  transition:background .2s;
+}
+.faq-q:hover{background:#f2f7fb}
+.faq-q .ico{flex:0 0 auto;width:1.6rem;height:1.6rem;border-radius:50%;background:#e6eef6;color:var(--brand);
+  display:flex;align-items:center;justify-content:center;font-weight:800;transition:transform .25s,background .25s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.15rem 1.05rem;font-size:.92rem;color:var(--ink-2)}
+
+/* CTA banner */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 60%,var(--brand-2));
+  border-radius:22px;color:#fff;padding:clamp(1.8rem,4.5vw,3rem);text-align:center;
+  box-shadow:var(--shadow-lg);position:relative;overflow:hidden;
+}
+.cta::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 15% 20%,rgba(232,163,61,.35),transparent 50%);
+}
+.cta > *{position:relative;z-index:1}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.88);max-width:38rem;margin:.8rem auto 1.5rem;font-size:.97rem}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center}
+
+/* footer */
+.site-footer{background:#0f2438;color:#c8d6e2;padding:3rem 0 1.5rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem;font-weight:750}
+.site-footer ul{list-style:none;display:grid;gap:.5rem}
+.site-footer a{color:#a8bccd;font-size:.9rem}
+.site-footer a:hover{color:var(--accent-soft)}
+.site-footer p{font-size:.9rem;color:#93a9bc;line-height:1.85}
+.footer-bottom{
+  margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8aa1b5;
+}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(18,48,79,.96);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;
+  font-size:1.1rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s,background .2s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(9,24,38,.62);display:flex;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:150;opacity:0;pointer-events:none;transition:opacity .25s;
+}
+.modal.open{opacity:1;pointer-events:auto}
+.modal-panel{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.7rem 1.6rem;
+  box-shadow:var(--shadow-lg);transform:translateY(14px);transition:transform .25s;max-height:86vh;overflow:auto;
+}
+.modal.open .modal-panel{transform:translateY(0)}
+.modal-panel h3{margin-bottom:.6rem}
+.modal-panel p{font-size:.93rem;color:var(--ink-2);margin-bottom:.8rem}
+.modal-close{position:absolute;top:1rem;right:1rem;width:34px;height:34px;border-radius:50%;background:#eef3f8;color:var(--ink-2);font-size:1rem}
+.modal-panel{position:relative}
+.form-row{display:grid;gap:.6rem;margin-top:1rem}
+.form-row input,.form-row textarea{
+  width:100%;padding:.7rem .9rem;border:1.5px solid var(--line);border-radius:12px;font:inherit;font-size:.93rem;
+  background:#fbfdff;color:var(--ink);
+}
+.form-row input:focus,.form-row textarea:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(47,127,181,.14)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .two-col{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 4vw 1rem}
+  .nav.open{display:block}
+  .nav-list{flex-direction:column;align-items:stretch;gap:.15rem}
+  .nav-list a{padding:.72rem .9rem;border-radius:10px}
+  .hero-stats{grid-template-columns:1fr;gap:.7rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .header-inner{padding:.6rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="dot"></span>开心亭亭五夜深爱官方</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false"><span></span></button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#menu">深夜茶单</a></li>
+        <li><a href="#story">亭下故事</a></li>
+        <li><a href="#craft">夜间茶艺</a></li>
+        <li><a href="#notes">夜话征集</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-label="品牌首页">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <span class="hero-badge">深夜段 · 城市暖心茶饮</span>
+        <h1>开心亭亭五夜深爱官方<br><em>陪你把夜走完</em></h1>
+        <p>开心亭亭五夜深爱官方，是一个专为深夜时段而生的暖心茶饮与夜话亭品牌。我们在城市仍亮着灯的那些路口支起一座小亭，用一杯温度刚好的茶、一段不必分清身份的对话，接住每一个夜归人。这里没有催促，也没有标准答案，只有稳定的茶汤、柔和的灯光，以及愿意听你把话说完的人。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#menu">查看深夜茶单</a>
+          <button class="btn btn-ghost" id="shareBtn">分享给夜归的朋友</button>
+        </div>
+        <div class="hero-stats">
+          <div><b>5,200+</b><span>夜间出品杯数（本月）</span></div>
+          <div><b>23:00</b><span>亭下夜话固定开场</span></div>
+          <div><b>4.9 / 5</b><span>深夜到访者评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=1000&q=80" alt="开心亭亭五夜深爱官方的夜间茶亭，暖光下的茶壶与两杯热茶">
+        <figcaption>深夜亭台，一壶热茶，等待每一位推门而入的夜归人。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="menu" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Midnight Tea Menu</span>
+        <h2>深夜茶单：为夜晚定制的温度与配方</h2>
+        <p>开心亭亭五夜深爱官方的茶单不做花哨堆砌，每一款都围绕「夜里喝得舒服」去调整浓度、甜度与回甘节奏。越晚的时段，茶汤越柔、咖啡因越克制，让身体慢慢松下来，又不至于在凌晨三点清醒到天亮。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-wrap">
+          <input type="search" id="searchInput" placeholder="搜索茶品或风味，如：乌龙、姜、低因" aria-label="搜索深夜茶单">
+          <span class="s-icon">⌕</span>
+        </div>
+        <div class="tags" role="group" aria-label="茶单分类筛选">
+          <button class="tag active" data-tag="全部">全部</button>
+          <button class="tag" data-tag="暖心">暖心</button>
+          <button class="tag" data-tag="低因">低因</button>
+          <button class="tag" data-tag="果香">果香</button>
+          <button class="tag" data-tag="草本">草本</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">当前展示全部茶单，共 8 款深夜出品。</p>
+
+      <div class="grid-products" id="productGrid">
+        <article class="card" data-tag="暖心">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=800&q=80" alt="开心亭亭五夜深爱官方的深夜姜枣红茶，杯中泛着暖色茶汤">
+            <span class="card-badge">店长推荐</span>
+          </div>
+          <div class="card-body">
+            <h3>亭下姜枣暖红茶</h3>
+            <p>红茶为底，加入手拍老姜与去核红枣慢煮十二分钟。入口先是红糖般的甜润，随后有一层淡淡的姜辛从喉咙散开，是很适合在夜风里走了一路之后喝下的第一杯。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" data-count="128">♡ <span>128</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <span class="grow">¥18</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="低因">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?auto=format&fit=crop&w=800&q=80" alt="开心亭亭五夜深爱官方低因烘焙乌龙茶，褐色茶汤置于陶杯中">
+            <span class="card-badge">低因优选</span>
+          </div>
+          <div class="card-body">
+            <h3>低因烘焙乌龙</h3>
+            <p>经过低温脱因处理的乌龙，保留了焙火香与岩韵，咖啡因含量大幅降低。汤色偏琥珀，冷热皆宜，凌晨喝完也能安心睡，是夜话亭里续杯率最高的一款。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" data-count="96">♡ <span>96</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <span class="grow">¥22</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="果香">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1546173159-315724a31696?auto=format&fit=crop&w=800&q=80" alt="开心亭亭五夜深爱官方西柚白茶，透明玻璃杯中有果片与冰块">
+            <span class="card-badge">清爽</span>
+          </div>
+          <div class="card-body">
+            <h3>西柚冷萃白茶</h3>
+            <p>用白毫银针冷萃六小时，再兑入现切西柚汁，酸度被压得很轻，只剩一层清亮的果香。适合刚结束加班、还没完全回神的夜晚，一口下去像把闷在胸口的东西松开。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" data-count="74">♡ <span>74</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <span class="grow">¥25</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="草本">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=80" alt="开心亭亭五夜深爱官方洋甘菊草本特调，白色花朵漂浮在茶面上">
+            <span class="card-badge">无咖啡因</span>
+          </div>
+          <div class="card-body">
+            <h3>洋甘菊安睡特调</h3>
+            <p>洋甘菊、柠檬草与少量薰衣草拼配，热饮时香气最先浮上来。入口微甜，尾调干净，喝完嘴里不留涩感。许多夜归人会带着它坐在亭边，把一天的话慢慢说完再回家。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" data-count="112">♡ <span>112</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <span class="grow">¥20</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="暖心">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=800&q=80" alt="开心亭亭五夜深爱官方桂圆红枣暖茶，茶汤浓稠带有桂圆肉">
+            <span class="card-badge">暖胃</span>
+          </div>
+          <div class="card-body">
+            <h3>桂圆红枣暖茶</h3>
+            <p>桂圆肉与红枣久煮出胶质，茶汤呈深琥珀色，带一点自然的甜。适合手脚容易发凉、深夜久坐的人，小口喝比大口灌更舒服，也更容易让人安静下来。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" data-count="88">♡ <span>88</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <span class="grow">¥19</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="低因">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80" alt="开心亭亭五夜深爱官方午夜焙茶拿铁，奶泡细腻的深色饮品">
+            <span class="card-badge">夜间限定</span>
+          </div>
+          <div class="card-body">
+            <h3>午夜焙茶拿铁</h3>
+            <p>焙茶粉与温牛奶打发出细密奶泡，甜度可调至三分以下。焙火的焦香与乳香叠在一起，是深夜亭下最像「拥抱」的一杯，喝完手上还留着温热。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" data-count="63">♡ <span>63</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <span class="grow">¥24</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="果香">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=800&q=80" alt="开心亭亭五夜深爱官方莓果洛神花茶，杯中茶汤呈通透红色">
+            <span class="card-badge">酸甜</span>
+          </div>
+          <div class="card-body">
+            <h3>莓果洛神花茶</h3>
+            <p>洛神花配冻干草莓与覆盆子，酸味明亮但不过分。冰镇后喝像把白天积攒的疲惫冲走一层；热饮则更像睡前的最后一道仪式。夜间限量供应，售完即止。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" data-count="57">♡ <span>57</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <span class="grow">¥23</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="草本">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?auto=format&fit=crop&w=800&q=80" alt="开心亭亭五夜深爱官方陈皮普洱，深色茶汤盛在粗陶杯里">
+            <span class="card-badge">解腻</span>
+          </div>
+          <div class="card-body">
+            <h3>陈皮普洱</h3>
+            <p>老陈皮与新熟普按比例拼配，茶汤厚而不浑，陈香在呼吸间慢慢升起来。适合晚餐吃得偏油腻的深夜，一口茶下去，胃里沉甸甸的感觉会松动一些。</p>
+            <div class="card-meta">
+              <button class="mini-btn like-btn" data-count="91">♡ <span>91</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <span class="grow">¥26</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Our Story</span>
+        <h2>亭下故事：开心亭亭五夜深爱官方为什么只在深夜出现</h2>
+        <p>我们最初只想解决一件事——夜里想喝一杯热茶，却总找不到愿意认真做它的人。于是有了这座只在深夜亮灯的小亭，也慢慢形成了一个被称作「夜话亭」的地方。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <b>2019 · 一个没有准备充分的开端</b>
+          <p>第一座亭子搭在老街转角，只有八个座位和一盏会晃的灯。那天夜里下着细雨，一位刚下夜班的护士推门进来，问有没有不刺激胃的热茶。我们临时煮了一壶姜枣红茶，她坐了很久。后来开心亭亭五夜深爱官方的第一份茶单，就是照着她的需求定下来的。</p>
+        </div>
+        <div class="tl-item">
+          <b>2021 · 夜话亭的规矩</b>
+          <p>亭下慢慢聚起了更多夜归人：代驾师傅、值夜班的调度员、赶稿的编辑、失眠的论文作者。我们定下三条规矩——不问来处、不劝酒、不催人走。开心亭亭五夜深爱官方相信，深夜的对话不需要结论，被完整地听完就已经足够。</p>
+        </div>
+        <div class="tl-item">
+          <b>2023 · 低因茶研发计划</b>
+          <p>不少客人反映半夜喝茶会睡不着。于是我们联合茶研团队做了低温脱因与焙火拼配，把深夜茶单的咖啡因整体压下来，同时保住香气与回甘。低因烘焙乌龙、洋甘菊安睡特调都是那一年推出的，至今仍是五夜深爱官方最受欢迎的出品。</p>
+        </div>
+        <div class="tl-item">
+          <b>2026 · 二十八座亭，同一种温度</b>
+          <p>如今开心亭亭五夜深爱官方在城市里点亮了二十八座夜间亭台，每一座的灯光色温、茶汤温度与出杯时间都统一到标准区间。变的是城市，不变的是凌晨推门时那句轻声的「来了，先喝口热的」。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="craft" class="alt-bg">
+    <div class="container">
+      <div class="two-col">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1523920290228-4f321a939b4c?auto=format&fit=crop&w=900&q=80" alt="开心亭亭五夜深爱官方的夜间茶艺师在亭中冲泡低因茶汤，动作从容">
+        </div>
+        <div>
+          <span class="eyebrow">Night Craft</span>
+          <h2>夜间茶艺：让身体在深夜被温柔对待</h2>
+          <p>夜里饮茶和白天不同。胃更敏感、心跳更快进入安静状态，因此开心亭亭五夜深爱官方把「温和」放在「浓郁」之前：水温控制在可入口的区间，出汤时间按茶类逐一分档，甜度默认偏低，把空间留给茶本身。</p>
+          <ul class="check-list">
+            <li><strong>水温先降下来：</strong>所有深夜热饮出杯温度落在 58～64℃ 之间，捧在手里刚好，入口不必等，也不烫舌。</li>
+            <li><strong>咖啡因分级标注：</strong>每款茶单明确标注低因、无因与常规三档，选茶时不用靠猜。</li>
+            <li><strong>糖度可自由削减：</strong>从三分到零糖均可定制，夜间出品默认只做轻甜。</li>
+            <li><strong>出杯节奏留白：</strong>夜话亭不追求流速，茶艺师会先递上热毛巾，再开始冲泡。</li>
+            <li><strong>残茶处理更慢：</strong>收杯时轻声询问口味是否合适，反馈会进入下一轮配方微调。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Night Notes</span>
+        <h2>夜话征集：来自亭下的真实片段</h2>
+        <p>开心亭亭五夜深爱官方每晚都会在亭台的留言册上留下几行字。下面是近期整理出的部分夜话，它们没有署名，只保留当时的温度与气味。点击爱心可以为你共鸣的那一段点一个赞。</p>
+      </div>
+      <div class="notes" id="noteList">
+        <article class="note">
+          <div class="note-top"><span class="avatar">夜</span><span>凌晨一点 · 代驾师傅</span></div>
+          <p>跑完最后一单，把车停好走进亭子，点了一杯姜枣暖红茶。喝完手上是热的，心里也是。开心亭亭五夜深爱官方最好的一点，是它不问你怎么这么晚，只问你要不要续。</p>
+          <div class="note-actions">
+            <button class="mini-btn like-btn" data-count="46">♡ <span>46</span></button>
+            <button class="mini-btn copy-note">复制</button>
+          </div>
+        </article>
+        <article class="note">
+          <div class="note-top"><span class="avatar">眠</span><span>凌晨两点 · 失眠的编辑</span></div>
+          <p>连续三周睡不着，偶然坐到亭里喝了一杯洋甘菊安睡特调。没有立刻困，但那种紧绷的声音小了很多。感谢五夜深爱官方把无咖啡因的茶做得不难喝，这件事比想象中重要。</p>
+          <div class="note-actions">
+            <button class="mini-btn like-btn" data-count="71">♡ <span>71</span></button>
+            <button class="mini-btn copy-note">复制</button>
+          </div>
+        </article>
+        <article class="note">
+          <div class="note-top"><span class="avatar">暖</span><span>深夜十一点半 · 值夜班的调度员</span></div>
+          <p>下班路过，看到亭子还亮着就进来了。低因烘焙乌龙热热地喝下去，焙火味把一整天的嘈杂压住了。开心亭亭五夜深爱官方的灯色很舒服，不刺眼，坐着发呆也行。</p>
+          <div class="note-actions">
+            <button class="mini-btn like-btn" data-count="58">♡ <span>58</span></button>
+            <button class="mini-btn copy-note">复制</button>
+          </div>
+        </article>
+        <article class="note">
+          <div class="note-top"><span class="avatar">话</span><span>凌晨三点 · 赶稿的写作者</span></div>
+          <p>低因茶配一盏灯，坐到打烊。茶艺师没有催我，只在续杯时放轻了脚步。五夜深爱官方的夜话亭让我意识到，深夜的陪伴其实可以很轻，轻到只是把杯子放在恰当的位置。</p>
+          <div class="note-actions">
+            <button class="mini-btn like-btn" data-count="83">♡ <span>83</span></button>
+            <button class="mini-btn copy-note">复制</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Night Ritual</span>
+        <h2>夜晚的生活建议：把时间还给自己</h2>
+        <p>开心亭亭五夜深爱官方并不主张熬夜，而是希望那些不得不晚睡的时刻，能过得更稳一点。以下是我们从夜归人身上学到、也被反复验证过的几个小习惯。</p>
+      </div>
+      <div class="grid-products">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80" alt="深夜暖光灯下的茶杯，代表开心亭亭五夜深爱官方推荐的夜间慢饮习惯">
+          </div>
+          <div class="card-body">
+            <h3>慢饮，不贪快</h3>
+            <p>夜里胃的蠕动变慢，一杯热茶喝上十五分钟反而更容易放松。把手机放到一边，让注意力跟着茶汤慢慢落下来，比一口气灌完更有安抚效果。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?auto=format&fit=crop&w=800&q=80" alt="夜晚城市街角路灯，呼应开心亭亭五夜深爱官方陪伴夜归人的理念">
+          </div>
+          <div class="card-body">
+            <h3>给自己一个收尾动作</h3>
+            <p>无论是洗一只杯子、关一盏灯，还是写下三行当天的事，固定的小动作能让大脑识别「今天结束了」。开心亭亭五夜深爱官方的亭台打烊前也会做同样的仪式。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=800&q=80" alt="深夜眺望远方灯光的人影，象征开心亭亭五夜深爱官方深夜陪伴主题">
+          </div>
+          <div class="card-body">
+            <h3>允许自己说累</h3>
+            <p>深夜最需要的往往不是解决方案，而是被允许疲惫。在亭下说出来，有人听着、应一声，情绪就有了落脚处，第二天也能重新开始。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问答：关于开心亭亭五夜深爱官方</h2>
+        <p>这里整理了夜归人最常问到的几个问题，涉及营业时段、低因标注与亭下夜话参与方式。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q">开心亭亭五夜深爱官方的夜话亭几点开始营业？<span class="ico">+</span></button>
+          <div class="faq-a"><p>夜话亭通常在晚间二十点陆续亮灯，二十三点整开始固定时段的亭下夜话，一直持续到凌晨四点。不同城市亭台的收灯时间会有半小时左右的浮动，具体以亭台灯箱上的当日提示为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">深夜喝你们的茶会影响睡眠吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>开心亭亭五夜深爱官方在茶单上标注了低因、无因与常规三档。深夜十一点之后，我们默认推荐低因或无因出品，例如洋甘菊安睡特调、低因烘焙乌龙，咖啡因含量已大幅降低，但仍建议对咖啡因敏感的人提前饮用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">亭下夜话需要报名或付费吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>不需要报名，也不设参与费。只要点一杯茶，就可以在夜话亭坐下听或说。分享环节没有指定话题，也没有轮流发言的强制要求，沉默同样是被允许的状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">可以一个人来吗？会不会被打扰？<span class="ico">+</span></button>
+          <div class="faq-a"><p>完全可以。开心亭亭五夜深爱官方设有单人位与临窗位，茶艺师会先观察你的状态再决定是否交谈。不想说话时，只要把桌上小灯转向内侧，就表示「今晚只想安静地坐一会儿」。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">能否把深夜茶单外带回家？<span class="ico">+</span></button>
+          <div class="faq-a"><p>可以。多数热饮提供双层隔热随行杯外带，茶汤温度会控制在 60℃ 左右，方便带走后慢慢喝。低因烘焙乌龙与莓果洛神花茶还有可冷藏的瓶装版本，适合第二天继续饮用。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="cta">
+        <h2>今晚，给自己留一杯热茶的时间</h2>
+        <p>开心亭亭五夜深爱官方始终相信，深夜值得被认真对待。无论你是刚结束一天的工作，还是只是睡不着想找个亮着灯的地方，亭下的灯都会等你。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="submitBtn">留下你的夜话</button>
+          <button class="btn btn-ghost" id="copyLinkBtn">复制本站链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>开心亭亭五夜深爱官方</h4>
+        <p>专注深夜时段的暖心茶饮与亭下夜话。以温和的茶汤、克制的咖啡因与不打烊的耐心，陪伴每一位夜归人走过城市最安静的那几个小时。</p>
+      </div>
+      <div>
+        <h4>深夜茶单</h4>
+        <ul>
+          <li><a href="#menu">姜枣暖红茶</a></li>
+          <li><a href="#menu">低因烘焙乌龙</a></li>
+          <li><a href="#menu">洋甘菊安睡特调</a></li>
+          <li><a href="#menu">桂圆红枣暖茶</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>品牌内容</h4>
+        <ul>
+          <li><a href="#story">亭下故事</a></li>
+          <li><a href="#craft">夜间茶艺</a></li>
+          <li><a href="#notes">夜话征集</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>夜间时段</h4>
+        <ul>
+          <li>开灯时间：每晚 20:00</li>
+          <li>亭下夜话：23:00 开场</li>
+          <li>收灯时间：次日 04:00</li>
+          <li>外带服务：全程提供</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 开心亭亭五夜深爱官方 · 深夜陪伴茶饮与夜话亭</span>
+      <span>愿每一个不眠的夜晚，都有一杯温度刚好的茶。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">留下你的夜话</h3>
+    <p>写下今晚让你想记住的一句话，它会被收录进开心亭亭五夜深爱官方的亭下留言册，与更多夜归人相遇。</p>
+    <div class="form-row">
+      <input type="text" id="noteName" placeholder="怎么称呼你（可不填）" aria-label="称呼">
+      <textarea id="noteText" rows="4" placeholder="例如：凌晨两点，喝下一杯低因乌龙，终于能安静地坐下来。" aria-label="夜话内容"></textarea>
+      <button class="btn btn-primary" id="noteSubmit" style="justify-content:center">提交夜话</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "开心亭亭五夜深爱官方",
+  "alternateName": "开心亭亭五夜深爱官方夜话亭",
+  "description": "开心亭亭五夜深爱官方是专注深夜时段的暖心茶饮与夜话亭品牌，提供低因茶饮、夜间茶艺与亭下夜话陪伴。",
+  "slogan": "陪你把夜走完",
+  "url": "https://www.kaixintingting-wuyeshenai.example",
+  "logo": "https://www.kaixintingting-wuyeshenai.example/logo.png",
+  "foundingDate": "2019",
+  "areaServed": "中国",
+  "knowsAbout": ["深夜茶饮", "低因茶", "夜话亭", "夜归人陪伴", "夜间茶艺"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "开心亭亭五夜深爱官方",
+  "url": "https://www.kaixintingting-wuyeshenai.example",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.kaixintingting-wuyeshenai.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航当前项高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href');
+    return id && id.length > 1 ? document.querySelector(id) : null;
+  });
+  function updateActive(){
+    var pos = window.scrollY + 120, current = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) current = i;
+    });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === current); });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* 茶单搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .card'));
+  var resultNote = document.getElementById('resultNote');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var tagOk = currentTag === '全部' || card.getAttribute('data-tag') === currentTag;
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var old = document.getElementById('emptyNote');
+    if(old) old.remove();
+    if(visible === 0){
+      var note = document.createElement('p');
+      note.className = 'empty-note';
+      note.id = 'emptyNote';
+      note.textContent = '没有找到匹配的深夜茶品，换个关键词试试，或查看全部茶单。';
+      document.getElementById('productGrid').appendChild(note);
+    }
+    resultNote.textContent = '当前筛选：' + currentTag + (kw ? ' · 关键词「' + searchInput.value.trim() + '」' : '') + '，共 ' + visible + ' 款深夜出品。';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  tags.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tags.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.like-btn');
+    if(!btn) return;
+    var span = btn.querySelector('span');
+    var base = parseInt(btn.getAttribute('data-count'), 10) || parseInt(span.textContent, 10);
+    if(btn.classList.contains('on')){
+      btn.classList.remove('on');
+      span.textContent = base;
+      btn.firstChild.nodeValue = '♡ ';
+    }else{
+      btn.classList.add('on');
+      span.textContent = base + 1;
+      btn.firstChild.nodeValue = '♥ ';
+      toast('已为这段夜话点赞');
+    }
+  });
+
+  /* 收藏 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.save-btn');
+    if(!btn) return;
+    if(btn.classList.contains('saved')){
+      btn.classList.remove('saved');
+      btn.textContent = '☆ 收藏';
+      toast('已取消收藏');
+    }else{
+      btn.classList.add('saved');
+      btn.textContent = '★ 已收藏';
+      toast('已加入你的深夜茶单收藏');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 复制链接 / 复制夜话 */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        toast(okMsg);
+      }).catch(function(){
+        fallbackCopy(text, okMsg);
+      });
+    }else{
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); toast(okMsg); }
+    catch(err){ toast('复制失败，请手动复制'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    copyText(window.location.href, '本站链接已复制，分享给夜归的朋友吧');
+  });
+  document.querySelectorAll('.copy-note').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var note = btn.closest('.note');
+      var p = note ? note.querySelector('p') : null;
+      copyText(p ? p.textContent.trim() : window.location.href, '夜话内容已复制');
+    });
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = {
+      title: document.title,
+      text: '开心亭亭五夜深爱官方，深夜陪你喝一杯热茶。',
+      url: window.location.href
+    };
+    if(navigator.share){
+      navigator.share(data).then(function(){ toast('感谢分享'); }).catch(function(){});
+    }else{
+      copyText(window.location.href, '已复制链接，可粘贴分享给朋友');
+    }
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  var noteText = document.getElementById('noteText');
+  var noteName = document.getElementById('noteName');
+  function openModal(){ modal.classList.add('open'); setTimeout(function(){ noteText.focus(); }, 260); }
+  function closeModal(){ modal.classList.remove('open'); }
+  document.getElementById('submitBtn').addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('noteSubmit').addEventListener('click', function(){
+    var text = noteText.value.trim();
+    if(text.length < 6){ toast('请至少写六个字，把今晚留下'); return; }
+    var name = noteName.value.trim() || '夜归人';
+    var list = document.getElementById('noteList');
+    var article = document.createElement('article');
+    article.className = 'note';
+    article.innerHTML =
+      '<div class="note-top"><span class="avatar">' + name.charAt(0) + '</span><span>刚刚 · ' + name + '</span></div>' +
+      '<p></p>' +
+      '<div class="note-actions">' +
+        '<button class="mini-btn like-btn" data-count="0">♡ <span>0</span></button>' +
+        '<button class="mini-btn copy-note">复制</button>' +
+      '</div>';
+    article.querySelector('p').textContent = text;
+    list.insertBefore(article, list.firstChild);
+    noteText.value = '';
+    noteName.value = '';
+    closeModal();
+    toast('夜话已收录进亭下留言册');
+    article.scrollIntoView({behavior:'smooth', block:'center'});
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
